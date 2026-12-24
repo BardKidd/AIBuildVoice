@@ -1,0 +1,74 @@
+{
+    "slot_index": 1,
+    "voice_changer_type": "Beatrice_v2",
+    "name": "低女聲+空間感",
+    "description": "",
+    "credit": "以 Common Voice 25 zh-TW（CC0）志願者錄音訓練",
+    "terms_of_use_url": "https://huggingface.co/datasets/JacobLinCool/common_voice_25_zh-TW_taiwan_accent",
+    "icon_file": null,
+    "speakers": {},
+    "version": "2.0.0-beta.1",
+    "zip_file": "low-female.zip",
+    "toml_file": "model_dir/1/model/paraphernalia_data_b_00010000/beatrice_paraphernalia_data_b_00010000.toml",
+    "dst_id": 0,
+    "pitch_shift": 0,
+    "pitch_shifts": [
+        13
+    ],
+    "formant_shift": 0.0,
+    "formant_shifts": [
+        0.0
+    ],
+    "model_info": {
+        "model": {
+            "version": "2.0.0-rc.0",
+            "name": "data_b_00010000",
+            "description": "No description for this model.\nこのモデルの説明はありません。\n"
+        },
+        "voice": {
+            "0": {
+                "name": "b",
+                "description": "No description for this voice.\nこの声の説明はありません。\n",
+                "average_pitch": 55.25,
+                "portrait": {
+                    "path": "noimage.png",
+                    "description": ""
+                }
+            }
+        }
+    },
+    "formant_shift_embeddings_file": null,
+    "phone_extractor_file": "model_dir/1/model/paraphernalia_data_b_00010000/phone_extractor.bin",
+    "pitch_estimator_file": "model_dir/1/model/paraphernalia_data_b_00010000/pitch_estimator.bin",
+    "speaker_embeddings_file": "model_dir/1/model/paraphernalia_data_b_00010000/speaker_embeddings.bin",
+    "waveform_generator_file": "model_dir/1/model/paraphernalia_data_b_00010000/waveform_generator.bin",
+    "embedding_setter_file": "model_dir/1/model/paraphernalia_data_b_00010000/embedding_setter.bin",
+    "chunk_sec": 0.2,
+    "use_merged_speaker_embedding": false,
+    "merged_speaker_id": 0,
+    "merged_speaker_weights_list": [
+        [
+            0.0
+        ],
+        [
+            0.0
+        ],
+        [
+            0.0
+        ]
+    ],
+    "merged_speaker_pitch_shifts": [
+        0,
+        0,
+        0
+    ],
+    "merged_speaker_formant_shifts": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "auto_pitch_shift": false,
+    "min_source_pitch": 30.0,
+    "max_source_pitch": 100.0,
+    "vq_neighbor_count": 0
+}
